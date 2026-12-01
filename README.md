@@ -1,3 +1,5 @@
 ### Hi there! 👋
 
-I'm Nathan, a freelance software engineer with over 10 years of experience specializing in natural language processing. I'm familiar with a wide range of computer technologies as wells as human languages. If you'd like to learn more about me or my work, you can visit my website at [nateglenn.com](https://www.nateglenn.com). If you'd like a free consultation on NLP or general engineering work, send me an email at <a href="nathan.g.glenn@gmail.com?subject=NLP consultation&body=Hi Nathan, I'd like to consult with you on a project.">nathan.g.glenn@gmail.com</a>. Talk to you soon!
+I'm Nathan, a software engineer and linguist. For the last four years I was a core engineer at Nonsense, where I built the LLM pipelines, transliteration, localization, push notification and experimentation systems behind [WordScenes](https://wordscenes.com), an app that teaches languages through movie scenes. I also maintained the [Soar](https://github.com/SoarGroup/Soar) cognitive architecture for the Center for Integrated Cognition, releasing versions 9.6.1 through 9.6.4 and rewriting much of [VisualSoar](https://github.com/SoarGroup/VisualSoar).
+
+I'm looking for my next role in applied AI engineering or experimentation infrastructure. More at [nateglenn.com](https://www.nateglenn.com), or email me at [nathan.g.glenn@gmail.com](mailto:nathan.g.glenn@gmail.com).
